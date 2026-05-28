@@ -1,0 +1,9 @@
+{
+  "name": "penguin-character",
+  "version": "0.1.0",
+  "title": "Penguin Character",
+  "author": "xrisk",
+  "factorio_version": "2.0",
+  "description": "Reskins the player character as a penguin. Static, non-directional sprite with a subtle idle bob.",
+  "dependencies": ["base"]
+}

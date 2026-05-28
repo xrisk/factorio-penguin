@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Packaged mod artifacts
+penguin-character_*.zip
+
+# Python
+__pycache__/
+*.pyc
