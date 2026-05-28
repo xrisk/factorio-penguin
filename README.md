@@ -44,13 +44,11 @@ cp -R factorio-penguin/penguin-character "$HOME/Library/Application Support/fact
 The folder **must** be named exactly `penguin-character` (it matches `name` in
 `info.json`).
 
-### Option B — packaged zip (how mods are normally distributed)
+### Option B — packaged zip (recommended for most users)
 
-```sh
-cd factorio-penguin
-zip -r penguin-character_0.1.0.zip penguin-character
-# then move penguin-character_0.1.0.zip into your mods folder
-```
+Download `penguin-character_0.1.0.zip` from the
+[**Releases**](https://github.com/xrisk/factorio-penguin/releases) page and drop it
+straight into your mods folder (no need to unzip — Factorio loads mod zips directly).
 
 ### Enable it
 
